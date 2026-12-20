@@ -13,8 +13,11 @@ I build digital businesses, lead product teams, and take ideas from hypothesis t
 ## What I'm building now
 
 - **5x5** — a competitive CS2 league focused on playing with friends and building a community.
-- **[Akyn.kz](https://github.com/workiskendir-hue/akyn.kz)** — a product experiment.
 - **AI-native products** — exploring how AI can turn complex workflows into intuitive customer experiences.
+
+## Personal projects
+
+- **[Akyn.kz](https://akyn.kz)** — a multilingual digital memorial dedicated to Kazakh national poet Qonysbai Abil, preserving his life and cultural legacy. [View repository](https://github.com/workiskendir-hue/akyn.kz).
 
 I use this space to share selected experiments, prototypes and ideas at the intersection of product, technology and business.
 
