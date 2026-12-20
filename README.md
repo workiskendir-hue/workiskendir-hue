@@ -1,16 +1,21 @@
-## Hi there 👋
+# Nurkhan Iskendir
 
-<!--
-**workiskendir-hue/workiskendir-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product & Business Executive · 3× CPO · Venture Builder**
 
-Here are some ideas to get you started:
+I build digital businesses, lead product teams, and take ideas from hypothesis to products that people use. My work spans marketplaces, fintech, entertainment, competitive gaming and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected experience
+
+- **Mycar** — led product development across the automotive ecosystem, including digital dealerships, financing and dealer operations.
+- **INUI Gaming** — helped build a competitive gaming platform around matchmaking, anti-cheat and community.
+- **Unico Play** — led the development and launch of a multi-platform streaming service.
+
+## What I'm building now
+
+- **5x5** — a competitive CS2 league focused on playing with friends and building a community.
+- **[Akyn.kz](https://github.com/workiskendir-hue/akyn.kz)** — a product experiment.
+- **AI-native products** — exploring how AI can turn complex workflows into intuitive customer experiences.
+
+I use this space to share selected experiments, prototypes and ideas at the intersection of product, technology and business.
+
+Based in Astana, Kazakhstan · [Connect on LinkedIn](https://www.linkedin.com/in/nurkhan-iskendir)
